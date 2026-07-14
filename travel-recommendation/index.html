@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Travel Explorer helps you discover inspiring beach, temple, and country recommendations."
+    />
+    <title>Travel Explorer | Discover Dream Destinations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo" aria-label="Travel Explorer home">✈ Travel Explorer</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="#beach-recommendations">Beach Recommendations</a>
+        <a href="#temple-recommendations">Temple Recommendations</a>
+        <a href="#country-recommendations">Country Recommendations</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Adventure, culture, and relaxation</p>
+          <h1>Discover Your Next Dream Destination</h1>
+          <p>
+            Travel Explorer curates extraordinary beach escapes, sacred temple visits, and iconic country highlights for every traveler.
+          </p>
+          <form class="search-bar" id="searchForm">
+            <input type="text" id="searchInput" placeholder="Search destinations" />
+            <button type="submit">Search</button>
+          </form>
+          <div class="hero-buttons">
+            <a href="#beach-recommendations" class="btn btn-primary">Beaches</a>
+            <a href="#temple-recommendations" class="btn btn-secondary">Temples</a>
+            <a href="#country-recommendations" class="btn btn-primary">Countries</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="beach-recommendations">
+        <div class="section-heading">
+          <p class="section-tag">Featured escapes</p>
+          <h2>Beach Recommendations</h2>
+          <p>Find sun-kissed shores and crystal-clear waters for your next getaway.</p>
+        </div>
+        <div class="card-grid">
+          <article class="destination-card" data-search="goa beach india paradise">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Golden sand beach with turquoise water" />
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-tag">Beach</span>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <h3>Goa Beach</h3>
+              <p class="location">India</p>
+              <p>Relax by vibrant shores, lively nightlife, and scenic sunsets.</p>
+              <p><strong>Best time:</strong> November to February</p>
+            </div>
+          </article>
+
+          <article class="destination-card" data-search="maldives beach tropical island">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80" alt="Overwater villas above blue sea in the Maldives" />
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-tag">Beach</span>
+                <span class="rating">★ 5.0</span>
+              </div>
+              <h3>Maldives Beach</h3>
+              <p class="location">Maldives</p>
+              <p>Discover luxurious lagoons, calm waters, and unforgettable marine views.</p>
+              <p><strong>Best time:</strong> November to April</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="temple-recommendations">
+        <div class="section-heading">
+          <p class="section-tag">Spiritual journeys</p>
+          <h2>Temple Recommendations</h2>
+          <p>Step into sacred spaces filled with history, architecture, and peace.</p>
+        </div>
+        <div class="card-grid">
+          <article class="destination-card" data-search="kedarnath temple india spirituality">
+            <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=900&q=80" alt="Snowy Himalayan temple surrounded by mountains" />
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-tag">Temple</span>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <h3>Kedarnath Temple</h3>
+              <p class="location">India</p>
+              <p>One of the holiest Shiva shrines, set amid dramatic Himalayan scenery.</p>
+              <p><strong>History:</strong> Ancient shrine linked to the Pandavas.</p>
+              <p><strong>Hours:</strong> 4:00 AM – 8:00 PM</p>
+            </div>
+          </article>
+
+          <article class="destination-card" data-search="angkor wat temple cambodia heritage">
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=80" alt="Stone temple towers at Angkor Wat at sunset" />
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-tag">Temple</span>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <h3>Angkor Wat</h3>
+              <p class="location">Cambodia</p>
+              <p>Explore a sacred temple complex known for its vast architecture and stone carvings.</p>
+              <p><strong>History:</strong> Built in the 12th century as a Hindu temple.</p>
+              <p><strong>Hours:</strong> 5:00 AM – 6:30 PM</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="country-recommendations">
+        <div class="section-heading">
+          <p class="section-tag">By country</p>
+          <h2>Recommendation by Country</h2>
+          <p>Choose a country to reveal must-visit places instantly.</p>
+        </div>
+        <div class="filter-panel">
+          <label for="countrySelect">Pick a country</label>
+          <select id="countrySelect">
+            <option value="India">India</option>
+            <option value="Japan">Japan</option>
+            <option value="France">France</option>
+          </select>
+        </div>
+        <div id="countryResults" class="card-grid"></div>
+      </section>
+
+      <section class="section featured-section">
+        <div class="section-heading">
+          <p class="section-tag">Curated picks</p>
+          <h2>Featured Destinations</h2>
+          <p>Discover a mix of scenic wonders and cultural landmarks.</p>
+        </div>
+        <div class="card-grid">
+          <article class="destination-card" data-search="taj mahal india monument">
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80" alt="The Taj Mahal shining in warm sunlight" />
+            <div class="card-body">
+              <h3>Taj Mahal</h3>
+              <p class="location">India</p>
+              <p>A timeless monument celebrated for its elegance and love story.</p>
+            </div>
+          </article>
+          <article class="destination-card" data-search="fushimi inari shrine japan torii gates">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80" alt="Thousands of red torii gates at Fushimi Inari Shrine" />
+            <div class="card-body">
+              <h3>Fushimi Inari Shrine</h3>
+              <p class="location">Japan</p>
+              <p>Walk through endless torii gates and enjoy peaceful mountain views.</p>
+            </div>
+          </article>
+          <article class="destination-card" data-search="eiffel tower france paris">
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=80" alt="The Eiffel Tower under a blue sky" />
+            <div class="card-body">
+              <h3>Eiffel Tower</h3>
+              <p class="location">France</p>
+              <p>An icon of romance, architecture, and the city of lights.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h3>About</h3>
+          <p>Travel Explorer inspires memorable journeys with trusted recommendations.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact Info</h3>
+          <p>Email: hello@travelexplorer.com</p>
+          <p>Phone: +1 555 123 4567</p>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Travel Explorer. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
